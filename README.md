@@ -25,7 +25,7 @@
 
 ## 🤝 Connect with me
 Open to collaborations, learning, and knowledge sharing.
-- Contact: **constanzaacorrea@gmail.com**
+- Contact: **conidevv@gmail.com**
 
 # 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=CnstanzaC&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
